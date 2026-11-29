@@ -70,6 +70,7 @@
 
 ## Digital Asian Studies
 - [Digital Resources and Projects on East Asia](https://prcurtis.com/DH/resources/)
+- [Digital China](https://github.com/fccsdigitalchina/digital-china)
 
 ## Digital History
 - [Digital History. Book](https://chnm.gmu.edu/digitalhistory/index.php.html)
