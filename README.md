@@ -71,6 +71,9 @@
 ## Digital Asian Studies
 - [Digital Resources and Projects on East Asia](https://prcurtis.com/DH/resources/)
 - [Digital China](https://github.com/fccsdigitalchina/digital-china)
+- [Research Guide for Chinese Studies](https://guides.library.harvard.edu/Chinese)
+- [Islam in South & Southeast Asia](https://guides.library.harvard.edu/Islam-SandSE-Asia)
+- [Research Guide for Japanese Studies](https://guides.library.harvard.edu/japanesestudies)
 
 ## Digital History
 - [Digital History. Book](https://chnm.gmu.edu/digitalhistory/index.php.html)
